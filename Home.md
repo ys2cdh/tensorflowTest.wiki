@@ -1,0 +1,1 @@
+https://kay-dev.tistory.com/entry/AI-%EC%9D%B4%EB%A1%A0-%EB%94%A5%EB%9F%AC%EB%8B%9D-%EB%AA%A8%EB%8D%B8%EC%9D%98-%ED%95%99%EC%8A%B5-%EB%B0%A9%EB%B2%95%EA%B3%BC-%EA%B0%9C%EB%85%90-Ft-Tensorflow-Keras
